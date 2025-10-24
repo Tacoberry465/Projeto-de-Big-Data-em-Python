@@ -410,7 +410,7 @@ st.markdown("---")
 st.markdown(
     """
     <div style='text-align: center; color: #666;'>
-        <b>Jefferson Costa</b>
+        <b>Jefferson Costa, Ricardo Cesar Ramos e Jacqueline Koas Stang</b>
     </div>
     """,
     unsafe_allow_html=True
